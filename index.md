@@ -4,7 +4,9 @@ layout: home
 
 hero:
   name: "bladow archive"
-  text: "OC，世界观，作品归档库"
+  text: "无人知晓                  
+            光明早已在很久以前   
+            被阴影绞杀"
   tagline: My great project tagline
   actions:
     - theme: brand
@@ -15,11 +17,11 @@ hero:
       link: /api-examples
 
 features:
-  - title: Feature A
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - title: Feature B
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - title: Feature C
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
+  - title: oc合集
+    details: 世界大爆发！
+  - title: 作品集
+    details: 绘图，摄影，PPT应有尽有
+  - title: 文学集
+    details: 开坑是永无止境的，文学是永无体现的
 ---
 
