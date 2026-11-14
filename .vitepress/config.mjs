@@ -1,28 +1,20 @@
 import { defineConfig } from 'vitepress'
 
-// https://vitepress.dev/reference/site-config
 export default defineConfig({
-  title: "bladow archive",
-  description: "OC，世界观，作品归档库",
+  title: "Bladow Archive",
+  description: "OC世界观，作品归档",
   themeConfig: {
-    // https://vitepress.dev/reference/default-theme-config
     nav: [
-      { text: 'Home', link: '/' },
-      { text: 'Examples', link: '/markdown-examples' }
+      { text: '首页', link: '/' },
+      { text: 'OC画廊', link: '/oc/' },
+      { text: '作品展', link: '/portfolio/' },
+      { text: '文学集', link: '/literature/' },
+      { text: '更新日志', link: '/changelog/' },
+      { text: '关于网站', link: '/about/' }
     ],
-
-    sidebar: [
-      {
-        text: 'Examples',
-        items: [
-          { text: 'Markdown Examples', link: '/markdown-examples' },
-          { text: 'Runtime API Examples', link: '/api-examples' }
-        ]
-      }
-    ],
-
+    sidebar: {},
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/vuejs/vitepress' }
+      { icon: 'github', link: 'https://github.com/NPSelina' }
     ]
   }
 })

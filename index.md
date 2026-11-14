@@ -4,10 +4,10 @@ layout: home
 
 hero:
   name: "bladow archive"
-  text: "无人知晓                  
-            光明早已在很久以前   
-            被阴影绞杀"
-  tagline: My great project tagline
+  text: 无人知晓<br>                  
+        光明早已在很久以前<br>   
+        被阴影绞杀<br>
+  tagline: My great project tagline？
   actions:
     - theme: brand
       text: Markdown Examples
