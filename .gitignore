@@ -1,1 +1,15 @@
-node_modules
+.vitepress/dist
+
+# 依赖包
+node_modules/
+
+# VitePress 打包产物 & 缓存（重点！）
+.vitepress/dist/
+.vitepress/cache/
+
+# 系统临时文件
+.DS_Store
+Thumbs.db
+
+# VS Code 个人配置（可选）
+.vscode/
